@@ -4,7 +4,6 @@
 </p>
 <p align="center">
 <a href="https://docs.listen-rs.com/"><img src="https://img.shields.io/badge/docs-API-blue.svg" /></a> &nbsp;
-<a href="https://github.com/piotrostr/listen"><img src="https://img.shields.io/github/stars/piotrostr/listen?style=social" /></a>
 <a href=""><img src="https://img.shields.io/badge/built_with-Rust-dca282.svg?logo=rust" /></a>
 </p>
 
@@ -80,9 +79,7 @@ And more!
 
 It works plug'n'play with [$arc rig
 framework](https://github.com/0xPlaygrounds/rig) framework allowing AI Agents
-interact with the Solana blockchain, see example:
-[src/agent.rs](https://github.com/piotrostr/listen/blob/main/src/agent.rs) and
-the output [image](https://github.com/piotrostr/listen/blob/main/example.png).
+interact with the Solana blockchain.
 
 Some more docs on the agentic stuff: [rig-onchain-kit](https://0xplaygrounds.github.io/rig-onchain-kit/introduction.html)
 
@@ -174,7 +171,7 @@ Grafana should show something like this
 <img
 width="910"
 alt="image"
-src="https://github.com/piotrostr/listen/assets/63755291/95668158-9f7d-4cd2-be84-7c2b893d3f5c">
+src="">
 
 ## Advanced Usage
 
@@ -193,6 +190,3 @@ Profile swap performance using DTrace to produce a flamegraph:
 ```bash
 ./hack/profile-swap.sh
 ```
-
-<img width="1210" alt="image" src="https://github.com/piotrostr/listen/assets/63755291/699405b7-adf0-448b-89c1-ba71152dc72b">
-
